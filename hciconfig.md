@@ -1,4 +1,3 @@
-# hciconfig
 ### Command name: hciconfig
 ### Command description:
 * hciconfig is used to configure Bluetooth devices. 
